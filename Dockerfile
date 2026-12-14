@@ -1,6 +1,6 @@
-# syntax=docker.io/docker/dockerfile:1.26
+# syntax=docker.io/docker/dockerfile:1.29
 
-FROM golang:1.26.5-trixie AS builder
+FROM golang:1.27.5-trixie AS builder
 WORKDIR /src
 COPY go.* ./
 RUN go mod download

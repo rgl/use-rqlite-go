@@ -1,5 +1,5 @@
 module use-rqlite-go
 
-go 1.26.5
+go 1.27.5
 
-require github.com/rqlite/gorqlite v0.0.0-20260504155303-50d445fd0ab9
+require github.com/rqlite/gorqlite v0.0.0-20261020015727-7224ce2bd419
